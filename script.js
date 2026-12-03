@@ -3,8 +3,11 @@ fruitButtons.forEach((button) => {
   button.addEventListener('click', () => {
     const detail = document.getElementById(`${button.dataset.fruit}-detail`);
     const isOpen = detail.classList.toggle('show');
-    button.querySelector('span').textContent = isOpen ? '−' : '+';
-    button.firstChild.textContent = isOpen ? '收合小檔案 ' : `展開${button.dataset.fruit === 'mango' ? '芒果' : '百香果'}小檔案 `;
+    detail.hidden = !isOpen;
+    button.setAttribute('aria-expanded', String(isOpen));
+    button.querySelector('[aria-hidden="true"]').textContent = isOpen ? '−' : '+';
+    const fruitName = button.dataset.fruit === 'mango' ? '芒果' : '百香果';
+    button.querySelector('.button-label').textContent = isOpen ? '收合小檔案' : `展開${fruitName}小檔案`;
   });
 });
 

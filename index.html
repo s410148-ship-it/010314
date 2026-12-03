@@ -36,8 +36,8 @@
       <div class="hero-visual" aria-label="芒果與百香果的品牌插畫展示">
         <div class="sun-burst"></div>
         <div class="leaf leaf-one"></div><div class="leaf leaf-two"></div><div class="leaf leaf-three"></div>
-        <div class="fruit mango-fruit"><img src="assets/芒果寫實照.png" alt="寫實風格的成熟芒果照片"></div>
-        <div class="fruit passion-fruit"><img src="assets/百香果寫實照.png" alt="寫實風格的切開百香果照片"></div>
+        <div class="fruit mango-fruit" aria-hidden="true"><span class="fruit-shine"></span></div>
+        <div class="fruit passion-fruit" aria-hidden="true"><span class="fruit-top"></span><span class="fruit-seeds">••••<br>••••</span></div>
         <div class="hero-sticker">自然<br><strong>好滋味</strong></div>
         <div class="hero-caption"><span class="caption-line"></span><span>芒果 × 百香果<br><strong>果園裡的雙重陽光</strong></span></div>
       </div>
@@ -48,15 +48,15 @@
     <section id="fruits" class="section-wrap fruits-section">
       <div class="section-heading"><div><p class="eyebrow">THE FRUIT NOTEBOOK</p><h2>兩種果實，<br><em>一樣的用心</em></h2></div><p>我們先從果實本身說起。<br>不多加想像，只把看得見、聞得到的特色，好好介紹給你。</p></div>
       <div class="fruit-grid">
-        <article class="fruit-card mango-card"><div class="card-art mango-art"><img src="assets/芒果寫實照.png" alt="寫實風格的成熟芒果照片"></div><div class="card-copy"><p class="card-label">01 / SUNSHINE GOLD</p><h3>芒果</h3><p>外皮帶著陽光般的暖色，果肉柔軟、香氣明顯，是熟悉又讓人期待的南國果實。</p><button class="outline-button" data-fruit="mango">展開芒果小檔案 <span>+</span></button><div class="detail" id="mango-detail">可觀察重點：外觀色澤、成熟度、香氣與口感，會因品種與採收狀態而不同。</div></div></article>
-        <article class="fruit-card passion-card"><div class="card-art passion-art"><img src="assets/百香果寫實照.png" alt="寫實風格的切開百香果照片"></div><div class="card-copy"><p class="card-label">02 / TROPICAL SPARK</p><h3>百香果</h3><p>切開後有明亮的酸香與獨特籽粒口感，適合喜歡清爽風味、想為日常加一點活力的人。</p><button class="outline-button" data-fruit="passion">展開百香果小檔案 <span>+</span></button><div class="detail" id="passion-detail">可觀察重點：果皮皺度、果肉香氣與籽粒口感，實際風味會依成熟程度而變化。</div></div></article>
+        <article class="fruit-card mango-card"><div class="card-art mango-art" aria-hidden="true"><span></span></div><div class="card-copy"><p class="card-label">01 / SUNSHINE GOLD</p><h3>芒果</h3><p>外皮帶著陽光般的暖色，果肉柔軟、香氣明顯，是熟悉又讓人期待的南國果實。</p><button class="outline-button" data-fruit="mango" aria-expanded="false" aria-controls="mango-detail"><span class="button-label">展開芒果小檔案</span><span aria-hidden="true">+</span></button><div class="detail" id="mango-detail" hidden>可觀察重點：外觀色澤、成熟度、香氣與口感，會因品種與採收狀態而不同。</div></div></article>
+        <article class="fruit-card passion-card"><div class="card-art passion-art" aria-hidden="true"><span></span></div><div class="card-copy"><p class="card-label">02 / TROPICAL SPARK</p><h3>百香果</h3><p>切開後有明亮的酸香與獨特籽粒口感，適合喜歡清爽風味、想為日常加一點活力的人。</p><button class="outline-button" data-fruit="passion" aria-expanded="false" aria-controls="passion-detail"><span class="button-label">展開百香果小檔案</span><span aria-hidden="true">+</span></button><div class="detail" id="passion-detail" hidden>可觀察重點：果皮皺度、果肉香氣與籽粒口感，實際風味會依成熟程度而變化。</div></div></article>
       </div>
       <p class="fact-note">* 以上為感官與外觀特色介紹，未涉及未經提供的產地、營養功效或認證資訊。</p>
     </section>
 
     <section id="story" class="story-section"><div class="section-wrap story-grid"><div class="story-image"><div class="story-sun"></div><div class="story-copy-art">一果一心<br><small>FROM THE HEART</small></div></div><div class="story-text"><p class="eyebrow">OUR LITTLE ORCHARD</p><h2>把在乎的人，<br><em>放進每一座果園</em></h2><p class="lead">為了讓最親近的人吃得健康，我們堅持用最費工、最天然的方式照顧果園。</p><p>這是「百芒之中」最單純的開始：把對家人的在意，放進每天照顧果實的細節裡。從芒果到百香果，我們想分享的不只是風味，也是一份願意慢下來、好好挑選的心意。</p><div class="story-signature">— 百芒之中，給每個想好好生活的家</div></div></div></section>
 
-    <section id="play" class="play-section section-wrap"><div class="play-intro"><p class="eyebrow">A LITTLE SURPRISE</p><h2>讓吉祥物<br><em>把好心情交給你</em></h2><p>點一下手上的百香果，看看牠會送給你什麼！這是一個小小互動，也是一份果園的問候。</p><div class="toast" id="toast" role="status" aria-live="polite">準備好了嗎？點點看！</div></div><div class="mascot-stage"><div class="spark spark-a">✦</div><div class="spark spark-b">✧</div><button class="mascot" id="mascot" aria-label="點擊吉祥物，讓牠送出百香果"><img class="mascot-image" src="assets/忙百.jpg" alt="百芒之中的芒果吉祥物，手上端著百香果"><span class="click-hint">點我一下！</span></button><div class="stage-ground"></div></div></section>
+    <section id="play" class="play-section section-wrap"><div class="play-intro"><p class="eyebrow">A LITTLE SURPRISE</p><h2>讓吉祥物<br><em>把好心情交給你</em></h2><p>點一下手上的百香果，看看牠會送給你什麼！這是一個小小互動，也是一份果園的問候。</p><div class="toast" id="toast" role="status" aria-live="polite">準備好了嗎？點點看！</div></div><div class="mascot-stage"><div class="spark spark-a" aria-hidden="true">✦</div><div class="spark spark-b" aria-hidden="true">✧</div><button class="mascot" id="mascot" aria-label="點擊吉祥物，讓牠送出百香果"><span class="mascot-leaf" aria-hidden="true"></span><span class="mascot-face" aria-hidden="true"><i></i><i></i><span>⌣</span></span><span class="mascot-body" aria-hidden="true"></span><span class="mascot-arm" aria-hidden="true"></span><span class="mascot-fruit" aria-hidden="true">✦</span><span class="click-hint">點我一下！</span></button><div class="stage-ground" aria-hidden="true"></div></div></section>
   </main>
 
   <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand-mark" href="#top"><span class="brand-seal">百</span><span><strong>百芒之中</strong><small>南國果舖</small></span></a><p>為最親近的人，留住一口自然的好滋味。</p><span class="footer-tag">MULTIMEDIA & AI PROJECT</span></div></footer>
